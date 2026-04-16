@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon" />
+
+</head>
+<body style="display: flex; justify-content: center; align-items: center; min-height: 90vh;">
+
+    <div style="width: 100%; max-width: 400px; border-radius: 3px; text-align: center; padding-top: 20px; padding-bottom: 20px; box-shadow: 0px 0px 10px #ccc;">
+        <form id="start" style="display: none;">
+            <h3>
+                Whatsapp API Gateway
+                <br>
+                <small>by wa.ndalu.id ---</small>
+            </h3>
+            <div>
+                <label for="api_key">Api Key</label>
+                <br />
+                <input id="api_key" type="text" name="api_key" value="" required style="width: 300px; margin: 5px 0 5px 0;">
+            </div>
+            <button id="start-button" style="margin-top: 5px;">start</button>
+        </form>
+    
+        <div style="margin: 20px 0 20px 0;">
+            <div
+                id="socket-message"
+                style="border: solid 1px rgba(0,0,0,0.5); display: none;
+                background-color: rgba(0, 255, 17, 0.1);
+                margin: 0 5px 5px 5px; border-radius: 5px; padding: 3px 0 3px 0;"
+            ></div>
+            <div
+                id="socket-error"
+                style="border: solid 1px rgba(0,0,0,0.5); display: none;
+                color: rgb(255, 255, 255); font-style: bold; background-color: rgba(255, 0, 0, 0.997);
+                margin: 0 5px 0 5px; border-radius: 5px; padding: 3px 0 3px 0;"
+            >error</div>
+        </div>
+    
+        <div style="display: flex; justify-content: center; align-items: center;">
+            <div style="width: 200px;">
+                <img
+                    src="/disconnect.png"
+                    alt="qrcode"
+                    id="qrcode"
+                    style="width: 100%; box-shadow: 0px 0px 10px #ccc; border: 5px solid white; box-sizing: border-box;"
+                >
+            </div>
+        </div>
+
+        <div style="margin-top: 10px;">
+            <form id="send-message" style="display: none;">
+                <hr>
+                <label for="target">Nomor tujuan<br /><sup>[kode-negara][nomor-tujuan]</sup></label>
+                <br>
+                <input name="target" type="text" id="target" style="width: 300px;">
+                <textarea name="message" id="message" cols="30" rows="5" style="margin-top: 10px; width: 300px;"></textarea>
+                <br>
+                <button style="margin-top: 10px;">send</button>
+            </form>
+        </div>
+
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/index.js"></script>
+</body>
+</html>

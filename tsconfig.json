@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+      "outDir": "./dist",
+      "target": "es6",
+      "module": "commonjs",
+      "esModuleInterop": true,
+      "forceConsistentCasingInFileNames": true,
+      "strict": true,
+      "skipLibCheck": true
+    },
+    "ignore_dirs": ["credentials", "public"],
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules"]
+  }
+  
